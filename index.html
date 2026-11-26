@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký khóa học - Bài 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf6f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .form-container {
+            max-width: 500px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #6a4c93;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+        textarea {
+            resize: vertical;
+            height: 100px;
+        }
+        button {
+            width: 100%;
+            background-color: #6a4c93;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #553b7a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Đăng Ký Khóa Học Web</h2>
+        <form action="#" method="POST">
+            
+            <div class="form-group">
+                <label for="fullname">Họ và tên:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên của bạn" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email liên hệ:</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Số điện thoại:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại của bạn">
+            </div>
+
+            <div class="form-group">
+                <label for="course">Chọn khóa học:</label>
+                <select id="course" name="course">
+                    <option value="html-css">HTML & CSS Căn Bản</option>
+                    <option value="javascript">JavaScript Nền Tảng</option>
+                    <option value="web-design">Thiết Kế Web UI/UX</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="note">Ghi chú thêm:</label>
+                <textarea id="note" name="note" placeholder="Nhập yêu cầu hoặc thắc mắc của bạn..."></textarea>
+            </div>
+
+            <button type="submit">Gửi Đăng Ký</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
